@@ -1,16 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nikhil Kumar Shrivastava, Full Stack Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nikhil Kumar Shrivastava — Full Stack Developer and AI Engineer, Ranchi, India">
+  <title>Nikhil Kumar Shrivastava — Full Stack Developer and AI Engineer</title>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .sans{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif}
+    #grid{animation:drift 12s linear infinite}
+    #bar{transform-origin:59px 236px;animation:grow .8s cubic-bezier(.2,.8,.2,1) both}
+    .in{opacity:0;animation:rise .7s cubic-bezier(.2,.8,.2,1) forwards}
+    .d1{animation-delay:.25s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}
+    .k{opacity:0;animation:cycle 9s infinite}
+    .k2{animation-delay:3s}.k3{animation-delay:6s}
+    #cur{animation:blink 1s steps(1) infinite}
+    #dot{animation:pulse 2s ease-in-out infinite}
+    @keyframes drift{from{transform:translate(0,0)}to{transform:translate(-32px,-32px)}}
+    @keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+    @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @keyframes cycle{0%{opacity:0;transform:translateY(6px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-6px)}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.in{opacity:1}.k{opacity:0}.k1{opacity:1}}
+  </style>
   <defs>
     <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#30363d" stroke-width="1"/></pattern>
     <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0.85"/><stop offset="1" stop-color="#0d1117" stop-opacity="0.2"/></linearGradient>
   </defs>
   <rect width="1200" height="300" fill="#0d1117"/>
-  <rect width="1200" height="300" fill="url(#g)"/>
+  <rect id="grid" width="1264" height="364" fill="url(#g)"/>
   <rect width="1200" height="300" fill="url(#f)"/>
-  <rect x="56" y="64" width="6" height="172" fill="#58a6ff"/>
-  <text x="88" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#58a6ff" letter-spacing="2">// FULL STACK ENGINEER · AI-INTEGRATED SYSTEMS</text>
-  <text x="86" y="170" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Nikhil Kumar Shrivastava</text>
-  <text x="88" y="218" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#8b949e">Web · Mobile · Backend · Cloud — owning systems from architecture to after launch</text>
-  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#8b949e" text-anchor="end">
+  <rect id="bar" x="56" y="64" width="6" height="172" fill="#58a6ff"/>
+  <g class="mono" font-size="18" fill="#58a6ff" letter-spacing="2">
+    <text class="k k1" x="88" y="104">// FULL STACK ENGINEER · AI-INTEGRATED SYSTEMS</text>
+    <text class="k k2" x="88" y="104">// GO · RUST · TYPESCRIPT · LLMs IN PRODUCTION</text>
+    <text class="k k3" x="88" y="104">// NOW BUILDING: SAFLOW · SHIFTENV · CRAFTPAGE</text>
+  </g>
+  <text class="sans in d1" x="86" y="170" font-size="58" font-weight="700" fill="#e6edf3">Nikhil Kumar Shrivastava<tspan id="cur" fill="#58a6ff">_</tspan></text>
+  <text class="sans in d2" x="88" y="218" font-size="22" fill="#8b949e">Web · Mobile · Backend · Cloud · AI — owning systems from architecture to after launch</text>
+  <g class="mono in d3" font-size="16" fill="#8b949e" text-anchor="end">
+    <circle id="dot" cx="938" cy="240" r="5" fill="#2da44e"/>
     <text x="1144" y="246">nikhilshrivastava.me</text>
     <text x="1144" y="270">Ranchi, India</text>
   </g>
