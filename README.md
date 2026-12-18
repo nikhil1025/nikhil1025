@@ -2,9 +2,16 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
-    <img alt="Nikhil Kumar Shrivastava — Full Stack Engineer" src="./assets/banner-light.svg" width="100%">
+    <img alt="Nikhil Kumar Shrivastava — Full Stack Engineer and AI Engineer from Ranchi, India (React, Next.js, Node.js, Go, Rust)" src="./assets/banner-light.svg" width="100%">
   </picture>
 </a>
+
+<h1 align="center">Nikhil Kumar Shrivastava — Full Stack Developer &amp; AI Engineer</h1>
+
+<p align="center">
+  <strong>Senior Full Stack Developer from Ranchi, India</strong> building web apps, mobile apps, backends and AI-powered SaaS with<br>
+  React · Next.js · Angular · React Native · Flutter · Node.js · NestJS · Go · Rust · PostgreSQL · AWS · Azure · LLMs
+</p>
 
 <p align="center">
   <a href="https://nikhilshrivastava.me"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-nikhilshrivastava.me-0969da?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -13,9 +20,9 @@
   <a href="mailto:nikhilshrivastava1025@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
-### About me
+## About Nikhil — Full Stack Engineer
 
-I'm a full-stack engineer who usually ends up owning a system end to end — architecture, build, launch, and what happens after it ships. I've worked across **e-commerce, quick commerce, EdTech, EV-charging infrastructure, healthcare and legal tech**, and I'm equally at home in the frontend, the backend, and the infrastructure underneath.
+I'm **Nikhil Kumar Shrivastava**, a senior full-stack developer with 6+ years of experience who usually ends up owning a system end to end — architecture, build, launch, and what happens after it ships. I've worked across **e-commerce, quick commerce, EdTech, EV-charging infrastructure, healthcare and legal tech**, and I'm equally at home in the frontend, the backend, and the infrastructure underneath.
 
 Lately I'm drawn to the harder problems inside a product: how it watches itself, secures itself, and recovers when something breaks — and how to bring AI into it in a way that actually helps.
 
@@ -24,7 +31,7 @@ Lately I'm drawn to the harder problems inside a product: how it watches itself,
 - 🤖 **AI:** LLM features inside products (multi-provider: Claude, OpenAI, Gemini, local models) and AI coding agents in my daily workflow
 - 📍 Ranchi, India — open to interesting projects and roles
 
-### What I'm building now
+## Products I'm building — SaaS, developer tools, AI
 
 | Product | What it does | Built with | Status |
 |---|---|---|---|
@@ -32,14 +39,14 @@ Lately I'm drawn to the harder problems inside a product: how it watches itself,
 | **ShiftEnv** | Secrets without `.env` files: local-first, end-to-end encrypted, switches environments by git branch. `shiftenv run -- npm start` injects the right secrets; a local portal is embedded in the binary | **Rust** · TypeScript · Next.js | 🛠️ In development |
 | **[craftpage](https://craftpage.app)** | Shareable photo-memory galleries, timelines and slideshows, with an editor (undo/redo, autosave), public share links and a separate, locked-down admin console | **Go** (chi, pgx) · Next.js 16 · PostgreSQL · Azure · Firebase Hosting | 🟢 Live |
 
-### AI in my work
+## AI engineering — LLMs in real products
 
 - **ytserve — AI YouTube Shorts SaaS:** transcribes long videos, lets an **LLM pick the strongest moments**, renders 9:16 clips with animated captions, then publishes or schedules them to connected channels. Pluggable model layer for **Claude, OpenAI, Gemini and Ollama**, with AI credits per plan. *(Go worker + FFmpeg, Next.js)*
 - **RED-e-charge:** AI/ML features on an EV-charging platform *(Python, React, React Native)*
 - **Grozep:** Senior Full Stack Developer and **AI Engineer**, leading the platform's build
 - **How I ship:** I build with AI coding agents every day — planning, implementation, tests and reviews — and keep the bar on tests, security and clear docs where a human owns the result
 
-### Tech I work with
+## Tech stack and skills
 
 **Languages**<br>
 <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white"> <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"> <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img alt="SQL" src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
@@ -56,7 +63,7 @@ Lately I'm drawn to the harder problems inside a product: how it watches itself,
 **Data & cloud**<br>
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"> <img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"> <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900"> <img alt="Azure" src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white">
 
-### Things I've built
+## Projects — client and product work
 
 | Project | What it is | Stack |
 |---|---|---|
@@ -67,9 +74,9 @@ Lately I'm drawn to the harder problems inside a product: how it watches itself,
 | **Oscholar** | Academic publishing and research platform | React · React Native · NestJS |
 | **Fast Services** | Premium home-services web app | Next.js · NestJS · AWS |
 
-Most of this work lives in private client repositories — the full case studies are on **[my portfolio →](https://nikhilshrivastava.me)**
+Most of this work lives in private client repositories — the full case studies are on **[Nikhil Kumar Shrivastava's portfolio — nikhilshrivastava.me →](https://nikhilshrivastava.me)**
 
-### Open source here
+## Open-source projects
 
 | Repository | Description |
 |---|---|
@@ -80,5 +87,5 @@ Most of this work lives in private client repositories — the full case studies
 ---
 
 <p align="center">
-  <sub>Have a product that needs someone to own it end to end? <a href="https://nikhilshrivastava.me">Let's talk.</a></sub>
+  <sub>Have a product that needs someone to own it end to end? <a href="https://nikhilshrivastava.me">Let's talk.</a><br>Nikhil Kumar Shrivastava · Full Stack Developer · AI Engineer · Ranchi, Jharkhand, India · <a href="https://nikhilshrivastava.me">nikhilshrivastava.me</a></sub>
 </p>
