@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nikhil Kumar Shrivastava, Full Stack Engineer">
+  <defs>
+    <pattern id="g" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#30363d" stroke-width="1"/></pattern>
+    <linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0.85"/><stop offset="1" stop-color="#0d1117" stop-opacity="0.2"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="#0d1117"/>
+  <rect width="1200" height="300" fill="url(#g)"/>
+  <rect width="1200" height="300" fill="url(#f)"/>
+  <rect x="56" y="64" width="6" height="172" fill="#58a6ff"/>
+  <text x="88" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#58a6ff" letter-spacing="2">// FULL STACK ENGINEER · AI-INTEGRATED SYSTEMS</text>
+  <text x="86" y="170" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Nikhil Kumar Shrivastava</text>
+  <text x="88" y="218" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="22" fill="#8b949e">Web · Mobile · Backend · Cloud — owning systems from architecture to after launch</text>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#8b949e" text-anchor="end">
+    <text x="1144" y="246">nikhilshrivastava.me</text>
+    <text x="1144" y="270">Ranchi, India</text>
+  </g>
+</svg>
